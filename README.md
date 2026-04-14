@@ -1,5 +1,8 @@
 # 🚀 Gen-Z Website - Modern React App
 
+<img width="1897" height="988" alt="image" src="https://github.com/user-attachments/assets/18eec9de-9934-4550-be86-b54bdad03d2e" />
+
+
 ## 📖 About
 
 A cutting-edge, modern website designed specifically for Gen-Z audiences! This project showcases the latest web development technologies with a sleek, responsive design that captures the vibrant and dynamic spirit of Generation Z.
